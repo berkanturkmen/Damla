@@ -8,3 +8,8 @@
 - İlk hizmetini alan müşterileri kendiliğinden bulma.
 - Müşteri başına durdurma ve gönderim geçmişi.
 - Türkçe ve İngilizce, açık ve koyu görünüm.
+
+### Düzeltme, 25 Aralık 2026
+
+- Bilgiler henüz hazırlanmadıysa liste bunu açıkça söyler.
+- WISECP’nin zamanlanmış görevleri durduysa modül sizi uyarır.
